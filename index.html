@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathaniel Liu</title>
+<meta name="claude:search" content="A plain, text-first portfolio page for a biomedical engineer. It lists case studies and projects, each with its own link, then a short experience list and contact details. Black text on white with one blue link colour, like a well-set document.">
+<meta name="description" content="Nathaniel Liu, biomedical engineer (MS 2026). Case studies in neurotech, clinical research support and healthcare product work.">
+<style>
+/* VOICE plain document: reads like a well-set one-page dossier, no decoration
+   IDEA a case file: each case is a numbered section you can link to directly
+   PICTURE none; the cases are the content
+   COLOUR white, near-black ink, one link blue; dark mode inverted
+   TYPE system sans, weight and size only
+   LAYOUT one 680px column; a contents list at top links to each case */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111315);--ink:light-dark(#16181b,#e7e9ec);--mute:light-dark(#555c66,#a2a9b3);--line:light-dark(#e2e5e9,#2a2f35);--link:light-dark(#1a56a8,#8ab8f0)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 20px 40px}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:36px;line-height:1.1;margin:0 0 6px;letter-spacing:-.01em}
+h2{font-size:24px;line-height:1.2;margin:56px 0 12px;padding-top:24px;border-top:1px solid var(--line)}
+h3{font-size:19px;line-height:1.3;margin:36px 0 4px}
+p,ul{margin:0 0 14px}
+ul{padding-left:20px}
+li{margin-bottom:6px}
+.sub{color:var(--mute);margin-bottom:16px}
+.links{display:flex;flex-wrap:wrap;gap:6px 20px}
+.meta{color:var(--mute);font-size:15px;margin-bottom:10px}
+.toc{list-style:none;padding:0}
+.toc li{margin-bottom:8px}
+.toc span{color:var(--mute)}
+dl{margin:0 0 14px}
+dt{font-weight:600;margin-top:10px}
+dd{margin:2px 0 0}
+.exp li{list-style:none;margin-left:-20px;margin-bottom:12px}
+.exp b{display:block}
+.exp span{color:var(--mute);font-size:15px}
+footer{color:var(--mute);font-size:14px;margin-top:56px}
+</style>
+</head>
+<body>
+<main>
+<h1>Nathaniel Liu</h1>
+<p class="sub">Biomedical engineer. MS, University of Arkansas, December 2026. Open to relocating.</p>
+<p class="links"><a href="mailto:nrliu21@outlook.com">nrliu21@outlook.com</a><a href="https://www.linkedin.com/in/xinnatliu">LinkedIn</a><a href="https://github.com/xinnatliu">GitHub</a></p>
+
+<p>I've done hands-on neurotech prototyping in a research lab and led a product team through healthcare venture validation. I work by testing with real people early and deciding on evidence. Below are the cases, with what I did and what I learned.</p>
+
+<h2>Cases</h2>
+<ul class="toc">
+  <li><a href="#neph">Prosthetic hand hardware in an FDA-approved trial</a> <span>· neurotech, clinical</span></li>
+  <li><a href="#eeg-headset">Testing an EEG headset on real heads</a> <span>· research, usability</span></li>
+  <li><a href="#bci">Multimodal brain-computer interface setups</a> <span>· systems, software</span></li>
+  <li><a href="#biobalance">BioBalance: deciding not to launch</a> <span>· product, business</span></li>
+  <li><a href="#careshare">CareShare: demand without economics</a> <span>· business</span></li>
+</ul>
+
+<h3 id="neph">Prosthetic hand hardware in an FDA-approved trial</h3>
+<p class="meta">Lab Assistant, Institute for Integrative and Innovative Research (I³R), University of Arkansas · 2023–2025</p>
+<p>The Neural Enabled Prosthetic Hand (NEPH) is an implanted prosthesis that restores a sense of touch for upper-limb amputees. It's in an FDA-approved clinical trial.</p>
+<dl>
+<dt>What I did</dt><dd>Soldered components and tested electrical connection integrity on both prototype units. Prepared and supported equipment for the trial, with direct exposure to trial procedures with patients.</dd>
+<dt>What I learned</dt><dd>Only two hands were built, and engineering wasn't the reason. The limits were surgical implantation capacity, finding patients with the right injury and compatibility, and IRB requirements. That's how medtech actually reaches patients.</dd>
+</dl>
+
+<h3 id="eeg-headset">Testing an EEG headset on real heads</h3>
+<p class="meta">BRAIN REU Student, University of Houston · Summer 2024</p>
+<p>A minimal-electrode EEG configuration (g.tec Unicorn) for rapid, on-site concussion screening in VR.</p>
+<dl>
+<dt>What I did</dt><dd>Built the data collection and EEG waveform analysis pipeline, and ran exploratory experiments looking for a signature to support VOMS-based screening. Built low-fidelity headset prototypes from 3D prints and off-the-shelf parts.</dd>
+<dt>What I found</dt><dd>Electrode fit failed for users with thick or textured hair and locs. Cheap early prototypes caught an accessibility gap before the final design.</dd>
+</dl>
+
+<h3 id="bci">Multimodal brain-computer interface setups</h3>
+<p class="meta">I³R, University of Arkansas · 2023–2025</p>
+<dl>
+<dt>What I did</dt><dd>Synchronized EEG (g.tec Nautilus), fNIRS (NIRx Aurora) and eye tracking through Lab Streaming Layer, including setups for doctoral research on at-home VR neurorehabilitation. Set up TENS systems for touch-feedback studies and debugged the Python interface that participants used to map where they felt stimulation. Wrote the lab protocols used to train new staff.</dd>
+<dt>The tradeoff</dt><dd>Every added signal costs setup time and participant burden. Choosing what to measure mattered as much as measuring it.</dd>
+</dl>
+
+<h3 id="biobalance">BioBalance: deciding not to launch</h3>
+<p class="meta">Student Product Manager, McMillon Innovation Studio · 2023–2024</p>
+<p>A gut microbiome app. I was promoted to product manager and hired a team of five from 20 candidates.</p>
+<dl>
+<dt>The evidence</dt><dd>100+ survey responses and 20 in-person interviews. I designed a Wizard of Oz test to check whether users would act on predictions before building the science.</dd>
+<dt>The call</dt><dd>No-go, and it was my call. Demand was strong, but the microbiome science couldn't support reliable food-sensitivity predictions. We'd have been selling predictions we couldn't stand behind.</dd>
+</dl>
+
+<h3 id="careshare">CareShare: demand without economics</h3>
+<p class="meta">Team member, McMillon Innovation Studio · 2022–2023</p>
+<dl>
+<dt>What I did</dt><dd>An alternative healthcare fund for small businesses and service workers. Partnered with a community clinic and interviewed 30 local business owners, the venture's buyers.</dd>
+<dt>The outcome</dt><dd>Demand was real, but the finance model showed a large upfront investment and years of losses. The team lead shelved it. My interviews were the customer evidence behind that review.</dd>
+</dl>
+
+<h2>Projects</h2>
+<ul>
+  <li><a href="https://github.com/xinnatliu/sysbio">sysbio</a>: a Python ODE model of a cardiac fibroblast signaling network, extended with an FGF feedback loop.</li>
+  <li>IV pump alarm system: a Raspberry Pi prototype to reduce nurse alarm fatigue (Senior Design).</li>
+  <li>Mobile urodynamic testing: 3rd place, NWA Biodesign Sprints pediatric hackathon, 2022.</li>
+</ul>
+
+<h2>Experience and education</h2>
+<ul class="exp">
+  <li><b>MS Biomedical Engineering, Healthcare Entrepreneurship</b><span>University of Arkansas · 2025–2026</span></li>
+  <li><b>Laboratory Assistant, I³R</b><span>University of Arkansas · May 2023 – Jul 2025</span></li>
+  <li><b>BRAIN REU Student</b><span>University of Houston · May – Jul 2024</span></li>
+  <li><b>Student Product Manager, McMillon Innovation Studio</b><span>University of Arkansas · Aug 2022 – May 2024</span></li>
+  <li><b>BS Biomedical Engineering, Computer Science minor, Engineering Honors</b><span>University of Arkansas · 2021–2025</span></li>
+</ul>
+<p><b>Tools:</b> C, Python, MATLAB · EEG, fNIRS, eye tracking, Lab Streaming Layer, TENS · SolidWorks, COMSOL, NEURON · soldering, 3D printing, Raspberry Pi · customer discovery, usability testing</p>
+
+<footer>© 2026 Nathaniel Liu</footer>
+</main>
+</body>
+</html>
